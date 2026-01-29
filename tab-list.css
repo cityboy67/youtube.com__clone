@@ -1,0 +1,31 @@
+.tab-list{
+  display: flex;
+  height: 56px;
+  position: fixed;
+  right: 0;
+  top: 56px;
+  left: 72px;
+  z-index: 50;
+  padding-left: 24px;
+  padding-right: 24px;
+  background-color: white;
+  opacity: 0.99;
+  overflow-x: auto;
+}
+.tab-list button{
+  margin-top: 12px;
+  margin-bottom: 12px;
+  margin-right: 12px;
+  border: none;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 10px;
+  font-family: Roboto, Arial;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+.rekomen-button{
+  background-color: black;
+  color: white;
+}
